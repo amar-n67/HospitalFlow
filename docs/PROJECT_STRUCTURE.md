@@ -55,7 +55,7 @@ HospitalFlow/                       Repository / application root
   .local/                         Private settings, pickups and backups; excluded from Git
 ```
 
-This layout follows the reference showTime project's root-level `Controllers`, `Models`, `Data`, `Services`, `Helpers`, `Database` and `wwwroot` convention. HospitalFlow uses Minimal API endpoint groups in `Controllers`; it does not require a conversion to MVC or Razor. The current UI remains in `wwwroot`, so no empty `Views` folder or unused view framework is added.
+HospitalFlow groups its source into root-level `Controllers`, `Models`, `Data`, `Services`, `Helpers`, `Database` and `wwwroot` directories. HospitalFlow uses Minimal API endpoint groups in `Controllers`; it does not require a conversion to MVC or Razor. The current UI remains in `wwwroot`, so no empty `Views` folder or unused view framework is added.
 
 `Program.cs` registers endpoint groups and security middleware. Controllers handle HTTP requests; `Services` contain feature operations implemented as sections of the shared PostgreSQL `Store`. Files named `Store.*.cs` are partial sections of that class, not separate dependency-injected service types. `Data` contains its connection and persistence foundation. `Models` hold data contracts, and `Helpers` hold shared access/validation rules. SQL business commands and constraints remain in `Database/Migrations`.
 

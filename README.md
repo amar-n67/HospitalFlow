@@ -20,7 +20,7 @@ dotnet run --launch-profile http
 
 Open **http://localhost:5136**. Stop with **Ctrl+C**. The shared PostgreSQL server stays running.
 
-The project now follows the reference showTime layout: root-level **Controllers, Models, Data, Services, Helpers, Database and wwwroot**. Open `HospitalFlow.sln` in your IDE. See [Quick start and commands](docs/QUICK_START.md) and [Project structure](docs/PROJECT_STRUCTURE.md).
+HospitalFlow organizes its source into root-level **Controllers, Models, Data, Services, Helpers, Database and wwwroot** directories. Open `HospitalFlow.sln` in your IDE. See [Quick start and commands](docs/QUICK_START.md) and [Project structure](docs/PROJECT_STRUCTURE.md).
 
 ## Current local installation
 

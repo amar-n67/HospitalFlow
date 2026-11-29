@@ -1,6 +1,6 @@
 # Run HospitalFlow
 
-The project uses the same clear root-level .NET organization as the reference showTime application. The project file and `Program.cs` are at the repository root, alongside `Controllers`, `Models`, `Data`, `Services`, `Helpers`, `Database` and `wwwroot`.
+HospitalFlow uses a root-level .NET project structure. The project file and `Program.cs` are at the repository root, alongside `Controllers`, `Models`, `Data`, `Services`, `Helpers`, `Database` and `wwwroot`.
 
 ## Start the existing installation
 
